@@ -54,8 +54,7 @@ Run the App
 python app.py
 
 📸 Demo
-
-<!-- (You can add a screenshot or GIF here to show the app in action) -->
+https://youtu.be/lL-bhwfru74?si=RKNQxytupO8wEih3
 
 🤝 Contributing
 
